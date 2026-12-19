@@ -1,6 +1,7 @@
 # Only reviewed skill sources belong here. Keep runs, models and local settings outside this tree.
 *
 !/.gitignore
+!/LICENSE
 !/README.md
 !/CHANGELOG.md
 !/docs/
