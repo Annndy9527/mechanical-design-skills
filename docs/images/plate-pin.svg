@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="460" viewBox="0 0 1160 460">
+<title>双孔板与台阶销的参数关系</title><desc>板为 50 × 30 × 4 毫米。两孔直径 4 毫米。孔距从 30 增至 34 毫米时，右孔和销轴向右移动 2 毫米。</desc>
+<rect width="1160" height="460" rx="16" fill="#f4f8fa"/>
+<path d="M602 28 V432" fill="none" stroke="#ccdce3" stroke-width="1.5"/>
+<g font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="50" fill="#143a51" text-anchor="start" font-size="24" font-weight="700">50 × 30 × 4 mm</text>
+<path d="M564.7,237.89 L435.7,349.61 435.7,379.4 564.7,267.68 Z" fill="#88adbd" stroke="#1d4d63" stroke-width="2.35"/>
+<path d="M435.7,349.61 L63.3,242.11 63.3,271.9 435.7,379.4 Z" fill="#bad1dc" stroke="#1d4d63" stroke-width="2.35"/>
+<path d="M192.3,130.39 L564.7,237.89 L435.7,349.61 L63.3,242.11 Z" fill="#dbeaf1" stroke="#1d4d63" stroke-width="2.35"/>
+<ellipse cx="202.28" cy="207.75" rx="17.2" ry="8.6" fill="#56849a" stroke="#173f55" stroke-width="2.2"/>
+<path d="M189.28 210.75 Q202.28 203.75 215.28 210.75" fill="none" stroke="#9cbdcb" stroke-width="1.6"/>
+<ellipse cx="425.72" cy="272.25" rx="17.2" ry="8.6" fill="#56849a" stroke="#173f55" stroke-width="2.2"/>
+<path d="M412.72 275.25 Q425.72 268.25 438.72 275.25" fill="none" stroke="#9cbdcb" stroke-width="1.6"/>
+<path d="M192.28 200.75 L143 113 H43" fill="none" stroke="#355d72" stroke-width="1.7"/>
+<text x="43" y="100" fill="#18384d" text-anchor="start" font-size="22" font-weight="500">2 × Ø4</text>
+<path d="M425.72 294.25 V70" fill="none" stroke="#ba601b" stroke-width="1.9" stroke-dasharray="10 6 2 6"/>
+<path d="M409.38 167.98 V197.77 a16.34 8.17 0 0 0 32.68 0 V167.98 Z" fill="#e99848" stroke="#8a430e" stroke-width="2.1"/>
+<ellipse cx="425.72" cy="167.98" rx="16.34" ry="8.17" fill="#ffcb80" stroke="#8a430e" stroke-width="2.1"/>
+<path d="M395.62 153.08 V167.98 a30.1 15.05 0 0 0 60.2 0 V153.08 Z" fill="#e99848" stroke="#8a430e" stroke-width="2.1"/>
+<ellipse cx="425.72" cy="153.08" rx="30.1" ry="15.05" fill="#ffda95" stroke="#8a430e" stroke-width="2.1"/>
+<path d="M455.82 153.08 L506 89 H558" fill="none" stroke="#985121" stroke-width="1.7"/>
+<text x="555" y="78" fill="#884015" text-anchor="end" font-size="21" font-weight="600">Ø7</text>
+<path d="M442.06 186.6 H554" fill="none" stroke="#985121" stroke-width="1.7"/>
+<text x="555" y="172" fill="#884015" text-anchor="end" font-size="21" font-weight="600">Ø3.8</text>
+<rect x="667.5" y="51.5" width="265" height="159" fill="#e3f1f1" stroke="#146a70" stroke-width="2.2"/>
+<ellipse cx="720.5" cy="131" rx="10.6" ry="10.6" fill="#fcffff" stroke="#146a70" stroke-width="2.1"/>
+<path d="M720.5 27 V111" fill="none" stroke="#577c89" stroke-width="1.25"/>
+<path d="M720.5 114 v34" fill="none" stroke="#146a70" stroke-width="1.3"/>
+<ellipse cx="879.5" cy="131" rx="10.6" ry="10.6" fill="#fcffff" stroke="#146a70" stroke-width="2.1"/>
+<path d="M879.5 27 V111" fill="none" stroke="#577c89" stroke-width="1.25"/>
+<path d="M879.5 114 v34" fill="none" stroke="#146a70" stroke-width="1.3"/>
+<path d="M653 131 H946 M800 66 v130" fill="none" stroke="#658c97" stroke-width="1.3" stroke-dasharray="11 5 2 5"/>
+<path d="M720.5 33 H776 M824 33 H879.5" fill="none" stroke="#146a70" stroke-width="1.75"/>
+<path d="M720.5 33 l11 -3 v6 Z M879.5 33 l-11 -3 v6 Z" fill="#146a70" stroke="#146a70" stroke-width="1.3"/>
+<text x="800" y="40" fill="#146a70" text-anchor="middle" font-size="23" font-weight="700">30</text>
+<ellipse cx="879.5" cy="131" rx="5" ry="5" fill="#c76519" stroke="#c76519" stroke-width="1"/>
+<path d="M879.5 131 L975 111 H1118" fill="none" stroke="#b75a14" stroke-width="1.7"/>
+<text x="1046" y="100" fill="#984509" text-anchor="middle" font-size="22" font-weight="600">X = +15 mm</text>
+<rect x="667.5" y="269.5" width="265" height="159" fill="#e3f1f1" stroke="#146a70" stroke-width="2.2"/>
+<ellipse cx="709.9" cy="349" rx="10.6" ry="10.6" fill="#fcffff" stroke="#146a70" stroke-width="2.1"/>
+<path d="M709.9 245 V329" fill="none" stroke="#577c89" stroke-width="1.25"/>
+<path d="M709.9 332 v34" fill="none" stroke="#146a70" stroke-width="1.3"/>
+<ellipse cx="890.1" cy="349" rx="10.6" ry="10.6" fill="#fcffff" stroke="#146a70" stroke-width="2.1"/>
+<path d="M890.1 245 V329" fill="none" stroke="#577c89" stroke-width="1.25"/>
+<path d="M890.1 332 v34" fill="none" stroke="#146a70" stroke-width="1.3"/>
+<path d="M653 349 H946 M800 284 v130" fill="none" stroke="#658c97" stroke-width="1.3" stroke-dasharray="11 5 2 5"/>
+<path d="M709.9 251 H776 M824 251 H890.1" fill="none" stroke="#146a70" stroke-width="1.75"/>
+<path d="M709.9 251 l11 -3 v6 Z M890.1 251 l-11 -3 v6 Z" fill="#146a70" stroke="#146a70" stroke-width="1.3"/>
+<text x="800" y="258" fill="#146a70" text-anchor="middle" font-size="23" font-weight="700">34</text>
+<ellipse cx="890.1" cy="349" rx="5" ry="5" fill="#c76519" stroke="#c76519" stroke-width="1"/>
+<path d="M890.1 349 L975 329 H1118" fill="none" stroke="#b75a14" stroke-width="1.7"/>
+<text x="1046" y="318" fill="#984509" text-anchor="middle" font-size="22" font-weight="600">X = +17 mm</text>
+</g>
+</svg>

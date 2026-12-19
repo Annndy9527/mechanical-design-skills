@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD出图"
+  short_description: "根据 NX 或 STEP 模型绘制、修改和核验机械零件图、装配图及打印图纸"
+  default_prompt: "请用 $cad 读取同版三维和现有工程图，生成可编辑的机械图并核对尺寸和打印比例。"

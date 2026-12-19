@@ -1,0 +1,4 @@
+interface:
+  display_name: "UG建模"
+  short_description: "从想法和参考件共同推敲结构，再创建、改参并验证原生 UG 零件与装配"
+  default_prompt: "请用 $ug 结合我的想法或参考件讨论结构、解释取舍，方案确定后用 UG/NX 建成可编辑的原生模型。"
