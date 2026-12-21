@@ -39,3 +39,9 @@
 !/skills/ug/examples/plate_pin.py
 !/skills/ug/references/sources.md
 !/skills/ug/scripts/run-journal.ps1
+
+# Packaging sources only. Keep generated installers and test directories local.
+!/tools/
+!/tools/Installer.cs
+!/tools/build_release.py
+!/tools/test_install.ps1

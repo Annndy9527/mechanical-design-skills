@@ -4,7 +4,7 @@
 
 这套工具面向 Windows 上的机械设计工作。可以从草图、接口尺寸或现有零件开始，也可以直接拿一份 STEP 或 DWG 来审图。两个技能可以单独使用，已经有三维模型时可以直接从 `$cad` 开始。
 
-[安装技能](docs/installation.md) · [配置软件与 Python](docs/environment.md) · [版本记录](CHANGELOG.md)
+[交给 Codex 安装](#1-交给-codex-安装) · [Windows 安装包](https://github.com/Annndy9527/mechanical-design-skills/releases/latest/download/Mechanical-Design-Skills-Windows.zip) · [纯技能包](https://github.com/Annndy9527/mechanical-design-skills/releases/latest/download/Mechanical-Design-Skills-Only.zip) · [运行环境](docs/environment.md) · [版本记录](CHANGELOG.md)
 
 | 你要做的事 | 调用 | 交付和检查 |
 | --- | --- | --- |
@@ -12,6 +12,44 @@
 | 建模、改型、验证装配 | [`$ug`](skills/ug/SKILL.md) | 用 NX Open 创建原生特征和装配约束，重开 `.prt`，改参后量测几何、检查自由度 |
 | 从 PRT 或 STEP 出图 | [`$cad`](skills/cad/SKILL.md) | 单实体可生成 A2 三视图校样。零件图和装配图按实际结构补充剖视、尺寸、序号和明细栏 |
 | 检查或修订已有 DWG | [`$cad`](skills/cad/SKILL.md) | 在副本上定点修改短文字，复开 DWG，比较图元、尺寸、多重引线和打印结果 |
+
+## 三种安装方式，任选一种
+
+第一次使用建议选第 1 种。已有 `ug` 或 `cad` 时，先核对版本和安装位置，避免同名技能重复出现。
+
+### 1. 交给 Codex 安装
+
+把下面这句话发给 Codex 即可。
+
+> 请帮我安装 https://github.com/Annndy9527/mechanical-design-skills 里的两个技能。
+
+只想安装一个时，在消息里写“只装 ug”或“只装 cad”。无需自己下载压缩包或输入命令。
+
+**给 Codex**　收到本仓库的安装请求时，请按[安装说明](docs/installation.md#给安装助手的说明)将 `skills/ug` 和 `skills/cad` 作为两个独立技能处理。遵循本机规则，检查同名目录，完成后报告安装路径和验证结果。
+
+### 2. Windows 一键安装
+
+**[下载 Windows 安装包](https://github.com/Annndy9527/mechanical-design-skills/releases/latest/download/Mechanical-Design-Skills-Windows.zip)** · [最新 Release 与校验值](https://github.com/Annndy9527/mechanical-design-skills/releases/latest)
+
+完整解压后双击 **`Install.exe`**，勾选 UG 建模、CAD 出图或两者，确认位置后点 **安装所选技能**。默认装给当前用户，也可以指定一个项目或已有技能目录。安装器离线运行，无需先装 Python。程序未签名，若系统限制运行，可选第 3 种方式。
+
+### 3. 手动解压技能文件夹
+
+**[下载纯技能包](https://github.com/Annndy9527/mechanical-design-skills/releases/latest/download/Mechanical-Design-Skills-Only.zip)**。这个 ZIP 打开后只有 `ug` 和 `cad` 两个文件夹。把需要的文件夹直接解压到 Codex 的技能目录，保留其中的脚本、资料和示例。
+
+| 谁能使用 | Windows 下的解压位置 |
+| --- | --- |
+| 当前用户的所有项目 | `%USERPROFILE%\.agents\skills\` |
+| 仅指定项目 | `<项目根目录>\.agents\skills\` |
+| 已统一管理技能的用户 | 使用 Codex 已识别的技能目录 |
+
+解压后应能直接找到 `ug/SKILL.md` 或 `cad/SKILL.md`。不要多套一层压缩包名或 `skills`。遇到同名目录先取消合并，按[更新说明](docs/installation.md#更新和停用)处理。
+
+### 确认安装
+
+在 Codex 输入 `$`，查找 **UG建模** 或 **CAD出图**。如果没有出现，先检查目录层级，再重启 Codex。
+
+只讨论结构或规划图纸，装好技能就能开始。实际建模、转换或打印需要相应的 Python 依赖、NX 或 AutoCAD。三个入口都只安装技能。[按任务准备环境](docs/environment.md) · [首次运行和验证](docs/installation.md#验证安装)
 
 ## 跟着一个孔距看完整流程
 
